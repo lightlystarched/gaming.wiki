@@ -1,6 +1,6 @@
 ### Brandfile
 
-* Link 1
+* [Features](https://github.com/lightlystarched/gaming/wiki/Features)
 * Link 2
 * Link 3
   * Link 4
